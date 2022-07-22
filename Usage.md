@@ -38,7 +38,7 @@ Most of the time, you will interact by clicking on the bot's UI, but there are a
 ### Automated Transitions ![image](https://user-images.githubusercontent.com/2078819/180350386-73e2a317-7477-407a-bb6b-e193e618516a.png)
 This is what you're here for.
 1. All sources other than the current playing source in the program scene and Master should be muted and at 100% volume
-1. Set the preview dB to the desired target volume (usually at a level where it peaks at -10 dB on AniCLover's setup)
+1. Set the preview dB to the desired target volume (usually at a level where it **peaks at -20 dB** on AniCLover's setup)
 1. `Transition Target Volume` will be automatically updated to be the preview dB
 1. Click ![image](https://user-images.githubusercontent.com/2078819/180350386-73e2a317-7477-407a-bb6b-e193e618516a.png)
 1. Audio will begin crossfading between the program and preview scene right away*

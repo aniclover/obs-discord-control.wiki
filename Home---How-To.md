@@ -42,7 +42,7 @@ This is what you're here for.
 1. `Transition Target Volume` will be automatically updated to be the preview dB
 1. Click ![image](https://user-images.githubusercontent.com/2078819/180350386-73e2a317-7477-407a-bb6b-e193e618516a.png)
 1. Audio will begin crossfading between the program and preview scene right away*
-1. After a delay of `Transition Visual Delay`, OBS scene transition will start
+1. After a delay of `Transition Visual Delay`, OBS scene transition will start. If the preview media is local (e.g. a recording), it will begin playing when the OBS transition is triggered.
 
 [*] "Crossfade" means the preview volume will go to 0%, unmute, and then gradually increase to `Transition Target Volume` while the program volume simultaneously goes to 0% over a duration of `Transition Crossfade`. After this is complete, the new preview source will be muted and brought back to 100% volume.
 
